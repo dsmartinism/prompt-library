@@ -1,6 +1,6 @@
 # prompt-library
 
-`prompt-library` is a curated archive of clinical vignettes and prompt engineering experiments. This repository explores the capabilities of LLMs—specifically **GPT-5.5**—in performing clinical reasoning and decision-making tasks.
+`prompt-library` is a curated archive of prompt engineering experiments in the medical field. This repository explores the capabilities of LLMs—specifically **GPT-5.5**—in performing clinical reasoning and decision-making tasks.
 
 ## The Approach
 My goal is to evaluate LLM performance through systematic testing. By comparing model outputs against established clinical "Gold Standards," this project aims to document the strengths and limitations of current AI models in medical practice.
